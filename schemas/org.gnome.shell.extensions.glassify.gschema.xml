@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.glassify"
+          path="/org/gnome/shell/extensions/glassify/">
+    <key name="window-transparency" type="i">
+      <default>20</default>
+      <range min="0" max="100"/>
+      <summary>Window transparency</summary>
+      <description>
+        How transparent application windows are: 0 keeps them solid,
+        100 makes them invisible.
+      </description>
+    </key>
+    <key name="panel-transparency" type="i">
+      <default>50</default>
+      <range min="0" max="100"/>
+      <summary>Top bar transparency</summary>
+      <description>
+        How transparent the top bar is: 0 keeps the theme's own background,
+        100 makes it invisible.
+      </description>
+    </key>
+  </schema>
+</schemalist>
