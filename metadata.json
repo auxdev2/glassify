@@ -1,0 +1,9 @@
+{
+  "uuid": "glassify@auxdev2.github.io",
+  "name": "Glassify",
+  "description": "Makes application windows and the top bar transparent. Two sliders in the preferences set how see-through each one is.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.glassify",
+  "url": "https://github.com/auxdev2/glassify",
+  "version": 1
+}

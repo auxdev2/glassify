@@ -1,0 +1,11 @@
+{
+  "name": "glassify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Transparent windows and top bar for GNOME Shell",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test-lib.mjs"
+  },
+  "license": "MIT"
+}
